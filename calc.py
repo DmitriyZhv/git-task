@@ -11,6 +11,7 @@ def subtract(a, b):
 
 def multiply(a, b):
     # TODO: реализовано
+    # Возвращает произведение
     return a * b
 
 def sqrt(x):
