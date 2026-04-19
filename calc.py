@@ -1,4 +1,4 @@
-# Автор: ...
+# Автор: Дмитрий Жуков
 
 def add(a, b):
     return a + b
@@ -9,8 +9,12 @@ def subtract(a, b):
 
 
 def multiply(a, b):
-    # TODO: не реализовано
-    return None
+    # TODO: реализовано
+    return a * b
+
+def sqrt(x):
+    # sqrt Возвращает квадратный корень числа
+    return math.sqrt(x)
 
 
 if __name__ == "__main__":
